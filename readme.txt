@@ -70,9 +70,9 @@ Please be aware that by using this TAGGRS Server-Side Integration plugin, data w
 
 = Third-Party Links =
 - **TAGGRS Service**: [TAGGRS](https://taggrs.io/)
-- **Terms and Conditions**: [TAGGRS Terms and Conditions](https://taggrs.io/en/terms-and-conditions/)
-- **Privacy Statement**: [TAGGRS Privacy Statement](https://taggrs.io/en/privacy-statement/)
-- **Service level agreement**: [TAGGRS Terms and Conditions](https://taggrs.io/en/service-level-agreement/)
+- **Terms and Conditions**: [TAGGRS Terms and Conditions](https://dashboard.taggrs.io/legal)
+- **Privacy Statement**: [TAGGRS Privacy Statement](https://dashboard.taggrs.io/legal/privacy)
+- **Service level agreement**: [TAGGRS Service Level Agreement](https://dashboard.taggrs.io/legal)
 
 = Legal Compliance =
 We advise all users to review Google Tag Manager's Terms of Service and Privacy Policy to ensure compliance with data protection and privacy laws applicable to your use case. It is your responsibility to adhere to any legal requirements pertaining to data collection and processing activities conducted through GTM.
